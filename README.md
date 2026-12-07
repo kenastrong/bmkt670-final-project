@@ -11,6 +11,7 @@ One row in my ML feature table = one Dodgers 2025 regular-season home game at Do
 
 ## Data Sources
 | Source | What it provides | Access |
+|---|---|---|
 | MLB Stats API | game ID, date, start time, game type, home/away team names and IDs, venue, day/night, doubleheader game number, probable starting pitcher | Free JSON API pulled from https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=119&season=YEAR&hydrate=probablePitcher
 | Baseball-Reference | date, opponent, home/away, W/L, runs for and against, division rank, streak, attendance | Hand-downloaded CSV on October 20, 2026, URL: https://www.baseball-reference.com/teams/LAD/YEAR-schedule-scores.shtml, scroll to Team Game-by-Game Schedule, Share & Export, Get table as CSV, Copy CSV text, paste into new file in data/manual as bballref_dodgers_2025.csv |
 | Baseball Savant (Statcast) | pitches, game_date, game_PK, whiff%, pitch velocity, pitcher run value, and opponents hits, batting average, and slugging against Dodgers pitchers | Hand-downloaded CSV on October 20, 2026, URL: https://baseballsavant.mlb.com/statcast_search?hfGT=R%7C&hfSea=2026%7C2025%7C2024%7C2023%7C2022%7C&player_type=pitcher&hfTeam=119%7C&group_by=team-date&sort_col=pitches&sort_order=desc#results, Player Type = Pitchers, Season = 2022-2026, Season Type = Regular Season, Team = Dodgers, Group By: Team & Game, exported as CSV and saved in data/manual as savant.csv |

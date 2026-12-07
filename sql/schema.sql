@@ -6,7 +6,7 @@ DROP TABLE IF EXISTS fact_game CASCADE;
 DROP TABLE IF EXISTS dim_opponent CASCADE;
 DROP TABLE IF EXISTS dim_date CASCADE;
 
--- One row = one calendar date that the Dodgers played on in 2025
+-- One row = one calendar date that the Dodgers played on
 CREATE TABLE dim_date (
     date_id      DATE PRIMARY KEY,
     season       INTEGER NOT NULL,
@@ -16,7 +16,7 @@ CREATE TABLE dim_date (
     is_holiday   BOOLEAN NOT NULL
 );
 
--- One row = one MLB team the Dodgers played in 2025
+-- One row = one MLB team the Dodgers played
 CREATE TABLE dim_opponent (
     opponent_id    INTEGER PRIMARY KEY,
     opponent_name  TEXT NOT NULL,
@@ -25,7 +25,7 @@ CREATE TABLE dim_opponent (
     abbreviation   TEXT NOT NULL
 );
 
--- One row = one Dodgers game in 2025
+-- One row = one Dodgers game
 CREATE TABLE fact_game (
     game_id            INTEGER PRIMARY KEY,
     date_id            DATE    NOT NULL REFERENCES dim_date(date_id),

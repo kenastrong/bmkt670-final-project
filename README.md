@@ -19,7 +19,7 @@ One row in my ML feature table = one Dodgers 2025 regular-season home game at Do
 ## How to Run
 1. Create and activate a virtual environment
 2. Install packages: pip install -r requirements.txt
-3. Create a .env file with DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD, and ANTHROPIC_API_KEY
+3. Create a .env file using the example set up in .env.example with DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD, and ANTHROPIC_API_KEY
 4. Pull the data: run each script in etl/ (python etl/extract_mlb_api.py, python etl/check_bball_ref.py, python etl/check_savant.py)  
 5. Build the database: run sql/schema.sql in pgAdmin or psql
 6. Confirm it worked: python db_check.py (should print all table names)
